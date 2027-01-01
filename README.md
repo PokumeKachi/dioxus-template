@@ -1,3 +1,5 @@
-# A template for a full-stack Rust web application.
+# Dioxus Template
 
-## Powered by Axum for backend, Askama for frontend HTML, HTMX for frontend interactivity, and Blades for frontend CSS
+A template for building full-stack web applications entirely in Rust.
+
+**Powered by Dioxus for full-stack development and Blades for frontend styling.**
